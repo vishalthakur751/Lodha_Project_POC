@@ -1,0 +1,19 @@
+notice_section :  xpath://span[text()='Notice']
+create_notice_btn :  xpath://a[@test-id="sidebar-notice-create-notice"]
+notice_page_header :  //h3[text()='Create Notice']
+tile_input :  xpath://input[@placeholder="Enter Title"]
+description_input :  xpath://div[@class="ql-editor ql-blank"]
+targeted_society_dropdown :  xpath://div[text()="Select Societies"]/following-sibling::div/input
+targeted_wings_dropdown :  xpath://div[text()="Select Wings"]/following-sibling::div/input 
+select_all_option :  xpath://button[contains(text(),"Select all")]
+targeted_flats_dropdown  : xpath://div[text()="Select Flats"]/following-sibling::div/input
+publish_btn :  id:create-notice-publish-btn
+targeted_residents_dropdown :  id:selecttargetgroup
+all_residents_option :  xpath://option[@value="All residents"]
+ptBtn: xpath://button[@id="create-notice-publish-btn"]
+calendar_icon :  xpath:(//div[@class="input-group-append cursor-pointer"])[1]
+upArrow : xpath:(//span[@class="chevron ngb-tp-chevron"])[2]
+okBtn : xpath://button[text()='OK']
+Notice_List : xpath://h3[text()='Notice List']
+Recent_Notice : (//td[contains(@class,"column-title")])[1]
+

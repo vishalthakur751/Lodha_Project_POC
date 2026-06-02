@@ -1,0 +1,738 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.14.4 on win32)" generated="2026-06-02T11:19:31.732502" rpa="false" schemaversion="5">
+<suite id="s1" name="Ticket Lifecycle Test" source="C:\Users\Vishal Thakur\RobotFramework\RobotFramework\tests\Lodha_Group_TC\Ticket_Lifecycle_Test.robot">
+<test id="s1-t1" name="Validate Mobile App Successful Login" line="18">
+<kw name="Launch Mobile Application Config" owner="Mobile_Config_Setup">
+<kw name="Open Application" owner="AppiumLibrary">
+<arg>${REMOTE_URL}</arg>
+<arg>platformName=Android</arg>
+<arg>automationName=UiAutomator2</arg>
+<arg>udid=${DEVICE_UDID}</arg>
+<arg>deviceName=${DEVICE_NAME}</arg>
+<arg>appPackage=com.digirealtytech.bellevie</arg>
+<arg>appActivity=.ui.splash.SplashActivity</arg>
+<doc>Opens a new application to the given Appium server.
+Capabilities of appium server, Android and iOS,
+Please check https://appium.io/docs/en/2.19/guides/caps/
+| *Option*            | *Man.* | *Description*     |
+| remote_url          | Yes    | Appium server url |
+| alias               | No     | alias             |</doc>
+<status status="PASS" start="2026-06-02T11:19:33.346372" elapsed="5.620839"/>
+</kw>
+<status status="PASS" start="2026-06-02T11:19:33.345093" elapsed="5.622698"/>
+</kw>
+<kw name="Login with valid credentials and validate home screen" owner="Mobile_Login">
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-06-02T11:19:43.973401" level="INFO">Slept 5 seconds.</msg>
+<arg>5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-06-02T11:19:38.971939" elapsed="5.001754"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2026-06-02T11:19:44.045029" level="INFO">criteria is com.android.permissioncontroller:id/permission_allow_button</msg>
+<arg>${allow_btn}</arg>
+<arg>30s</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2026-06-02T11:19:43.974114" elapsed="0.071271"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2026-06-02T11:19:44.054429" level="INFO">Clicking element 'id=com.android.permissioncontroller:id/permission_allow_button'.</msg>
+<msg time="2026-06-02T11:19:44.149885" level="INFO">criteria is com.android.permissioncontroller:id/permission_allow_button</msg>
+<arg>${allow_btn}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-02T11:19:44.046026" elapsed="0.104075"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2026-06-02T11:19:44.157599" level="INFO">Clicking element 'xpath=//android.widget.EditText[@hint='Mobile number']'.</msg>
+<msg time="2026-06-02T11:19:45.743652" level="INFO">xpath criteria: //android.widget.EditText[@hint='Mobile number']</msg>
+<arg>${mobile_text_field}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-02T11:19:44.151195" elapsed="1.592601"/>
+</kw>
+<kw name="Input Text" owner="AppiumLibrary">
+<msg time="2026-06-02T11:19:45.749415" level="INFO">Typing text '9582890924' into text field 'id=com.digirealtytech.bellevie:id/et_mobileno'</msg>
+<msg time="2026-06-02T11:19:46.453870" level="INFO">criteria is com.digirealtytech.bellevie:id/et_mobileno</msg>
+<arg>${mobile_number_field}</arg>
+<arg>9582890924</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-02T11:19:45.744986" elapsed="0.709323"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2026-06-02T11:19:46.462329" level="INFO">Clicking element 'id=com.digirealtytech.bellevie:id/btn_continue'.</msg>
+<msg time="2026-06-02T11:19:47.180179" level="INFO">criteria is com.digirealtytech.bellevie:id/btn_continue</msg>
+<arg>${continue_btn}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-02T11:19:46.454932" elapsed="0.725731"/>
+</kw>
+<kw name="Input Text" owner="AppiumLibrary">
+<msg time="2026-06-02T11:19:47.193771" level="INFO">Typing text '1234' into text field 'xpath=//android.widget.EditText'</msg>
+<msg time="2026-06-02T11:19:48.294221" level="INFO">xpath criteria: //android.widget.EditText</msg>
+<arg>${otp_field}</arg>
+<arg>${OTP}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-02T11:19:47.181340" elapsed="1.113146"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2026-06-02T11:19:49.017306" level="INFO">criteria is com.digirealtytech.bellevie:id/btn_yes</msg>
+<arg>${yes_btn}</arg>
+<arg>30s</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2026-06-02T11:19:48.294978" elapsed="0.722465"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2026-06-02T11:19:49.020210" level="INFO">Clicking element 'id=com.digirealtytech.bellevie:id/btn_yes'.</msg>
+<msg time="2026-06-02T11:19:49.112343" level="INFO">criteria is com.digirealtytech.bellevie:id/btn_yes</msg>
+<arg>${yes_btn}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-02T11:19:49.017731" elapsed="0.094816"/>
+</kw>
+<kw name="Expect Element" owner="AppiumLibrary">
+<msg time="2026-06-02T11:19:50.712955" level="INFO">criteria is com.digirealtytech.bellevie:id/bm_society</msg>
+<arg>${society_section}</arg>
+<arg>visible</arg>
+<doc>Verifies that the element with the given ``locator`` has the desired ``state`` (visible, not visible, enabled, disabled.)</doc>
+<status status="PASS" start="2026-06-02T11:19:49.112961" elapsed="1.600251"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-06-02T11:19:55.716399" level="INFO">Slept 5 seconds.</msg>
+<arg>5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-06-02T11:19:50.714403" elapsed="5.002211"/>
+</kw>
+<status status="PASS" start="2026-06-02T11:19:38.969085" elapsed="16.747764"/>
+</kw>
+<status status="PASS" start="2026-06-02T11:19:33.343703" elapsed="22.373738"/>
+</test>
+<test id="s1-t2" name="Create a ticket on mobile app and validate the ticket created successfully" line="22">
+<kw name="Open ticket section" owner="Mobile_Ticket">
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2026-06-02T11:19:55.965899" level="INFO">criteria is com.digirealtytech.bellevie:id/tv_society</msg>
+<arg>${select_society_dropdown}</arg>
+<arg>30s</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2026-06-02T11:19:55.722168" elapsed="0.244088"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2026-06-02T11:19:55.972856" level="INFO">Clicking element 'id=com.digirealtytech.bellevie:id/tv_society'.</msg>
+<msg time="2026-06-02T11:19:57.258375" level="INFO">criteria is com.digirealtytech.bellevie:id/tv_society</msg>
+<arg>${select_society_dropdown}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-02T11:19:55.966854" elapsed="1.291873"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2026-06-02T11:19:57.504593" level="INFO">xpath criteria: //android.widget.TextView[@text="sdettechFederation"]</msg>
+<arg>${society_option}</arg>
+<arg>30s</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2026-06-02T11:19:57.259475" elapsed="0.245293"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2026-06-02T11:19:57.511051" level="INFO">Clicking element 'xpath=//android.widget.TextView[@text="sdettechFederation"]'.</msg>
+<msg time="2026-06-02T11:19:57.918907" level="INFO">xpath criteria: //android.widget.TextView[@text="sdettechFederation"]</msg>
+<arg>${society_option}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-02T11:19:57.505125" elapsed="0.414200"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2026-06-02T11:19:59.649422" level="INFO">xpath criteria: //android.widget.TextView[@text='Shortcuts']</msg>
+<arg>${shortcuts_section}</arg>
+<arg>30s</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2026-06-02T11:19:57.921337" elapsed="1.728211"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2026-06-02T11:19:59.653393" level="INFO">Clicking element 'xpath=//android.widget.TextView[@text='Shortcuts']'.</msg>
+<msg time="2026-06-02T11:20:01.371536" level="INFO">xpath criteria: //android.widget.TextView[@text='Shortcuts']</msg>
+<arg>${shortcuts_section}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-02T11:19:59.649849" elapsed="1.721970"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-06-02T11:20:04.373991" level="INFO">Slept 3 seconds.</msg>
+<arg>3s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-06-02T11:20:01.372537" elapsed="3.001707"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2026-06-02T11:20:04.377525" level="INFO">Clicking element 'android=new UiScrollable(new UiSelector().scrollable(true)).scrollIntoView(new UiSelector().text("Tickets"))'.</msg>
+<arg>android=new UiScrollable(new UiSelector().scrollable(true)).scrollIntoView(new UiSelector().text("Tickets"))</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-02T11:20:04.374680" elapsed="4.049710"/>
+</kw>
+<status status="PASS" start="2026-06-02T11:19:55.720841" elapsed="12.703705"/>
+</kw>
+<kw name="Create ticket for specific targeted user" owner="Mobile_Ticket">
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<kw name="Capture Page Screenshot">
+<msg time="2026-06-02T11:20:13.998960" level="FAIL">Multiple keywords with name 'Capture Page Screenshot' found. Give the full name of the keyword you want to use:
+    AppiumLibrary.Capture Page Screenshot
+    SeleniumLibrary.Capture Page Screenshot</msg>
+<status status="FAIL" start="2026-06-02T11:20:13.998859" elapsed="0.000189">Multiple keywords with name 'Capture Page Screenshot' found. Give the full name of the keyword you want to use:
+    AppiumLibrary.Capture Page Screenshot
+    SeleniumLibrary.Capture Page Screenshot</status>
+</kw>
+<msg time="2026-06-02T11:20:14.002540" level="WARN">Keyword 'Capture Page Screenshot' could not be run on failure: Multiple keywords with name 'Capture Page Screenshot' found. Give the full name of the keyword you want to use:
+    AppiumLibrary.Capture Page Screenshot
+    SeleniumLibrary.Capture Page Screenshot</msg>
+<msg time="2026-06-02T11:20:14.003122" level="INFO">xpath criteria: //android.widget.Button[@text="Raise Ticket"]
+xpath criteria: //android.widget.Button[@text="Raise Ticket"]
+xpath criteria: //android.widget.Button[@text="Raise Ticket"]
+xpath criteria: //android.widget.Button[@text="Raise Ticket"]
+xpath criteria: //android.widget.Button[@text="Raise Ticket"]
+xpath criteria: //android.widget.Button[@text="Raise Ticket"]
+xpath criteria: //android.widget.Button[@text="Raise Ticket"]
+xpath criteria: //android.widget.Button[@text="Raise Ticket"]
+xpath criteria: //android.widget.Button[@text="Raise Ticket"]
+xpath criteria: //android.widget.Button[@text="Raise Ticket"]
+xpath criteria: //android.widget.Button[@text="Raise Ticket"]
+xpath criteria: //android.widget.Button[@text="Raise Ticket"]</msg>
+<msg time="2026-06-02T11:20:14.003319" level="FAIL">Element locator 'xpath=//android.widget.Button[@text="Raise Ticket"]' did not match any elements after 5 seconds</msg>
+<arg>${raise_ticket_option}</arg>
+<arg>5s</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="FAIL" start="2026-06-02T11:20:08.426076" elapsed="5.581046">Element locator 'xpath=//android.widget.Button[@text="Raise Ticket"]' did not match any elements after 5 seconds</status>
+</kw>
+<msg time="2026-06-02T11:20:14.007314" level="INFO">${is_visible} = False</msg>
+<var>${is_visible}</var>
+<arg>AppiumLibrary.Wait Until Element Is Visible</arg>
+<arg>${raise_ticket_option}</arg>
+<arg>5s</arg>
+<doc>Runs the specified keyword and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-06-02T11:20:08.425537" elapsed="5.581809"/>
+</kw>
+<kw name="Run Keyword If" owner="BuiltIn">
+<arg>${is_visible}</arg>
+<arg>AppiumLibrary.Click Element</arg>
+<arg>${raise_ticket_option}</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="PASS" start="2026-06-02T11:20:14.007519" elapsed="0.000659"/>
+</kw>
+<kw name="Run Keyword Unless" owner="BuiltIn">
+<msg time="2026-06-02T11:20:14.008518" level="WARN">Keyword 'BuiltIn.Run Keyword Unless' is deprecated. </msg>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2026-06-02T11:20:14.013127" level="INFO">Clicking element 'id=com.digirealtytech.bellevie:id/img_fabbtn_add'.</msg>
+<msg time="2026-06-02T11:20:15.074867" level="INFO">criteria is com.digirealtytech.bellevie:id/img_fabbtn_add</msg>
+<arg>${add_btn}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-02T11:20:14.009671" elapsed="1.065571"/>
+</kw>
+<arg>${is_visible}</arg>
+<arg>AppiumLibrary.Click Element</arg>
+<arg>${add_btn}</arg>
+<doc>*DEPRECATED since RF 5.0. Use native IF/ELSE or `Run Keyword If` instead.*</doc>
+<status status="PASS" start="2026-06-02T11:20:14.008440" elapsed="1.067202"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2026-06-02T11:20:15.267555" level="INFO">criteria is com.digirealtytech.bellevie:id/sp_select_area</msg>
+<arg>${select_area_dropdown}</arg>
+<arg>30s</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2026-06-02T11:20:15.076359" elapsed="0.191597"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2026-06-02T11:20:15.276283" level="INFO">Clicking element 'id=com.digirealtytech.bellevie:id/sp_select_area'.</msg>
+<msg time="2026-06-02T11:20:16.269791" level="INFO">criteria is com.digirealtytech.bellevie:id/sp_select_area</msg>
+<arg>${select_area_dropdown}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-02T11:20:15.268705" elapsed="1.001418"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2026-06-02T11:20:16.478748" level="INFO">xpath criteria: //android.widget.TextView[@text="My Apartment"]</msg>
+<arg>${my_apartment_option}</arg>
+<arg>30s</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2026-06-02T11:20:16.271129" elapsed="0.208019"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2026-06-02T11:20:16.488251" level="INFO">Clicking element 'xpath=//android.widget.TextView[@text="My Apartment"]'.</msg>
+<msg time="2026-06-02T11:20:17.472515" level="INFO">xpath criteria: //android.widget.TextView[@text="My Apartment"]</msg>
+<arg>${my_apartment_option}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-02T11:20:16.480015" elapsed="0.992856"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2026-06-02T11:20:17.635480" level="INFO">criteria is com.digirealtytech.bellevie:id/sp_select_category</msg>
+<arg>${select_category_dropdown}</arg>
+<arg>30s</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2026-06-02T11:20:17.473695" elapsed="0.162085"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2026-06-02T11:20:17.641484" level="INFO">Clicking element 'id=com.digirealtytech.bellevie:id/sp_select_category'.</msg>
+<msg time="2026-06-02T11:20:18.609711" level="INFO">criteria is com.digirealtytech.bellevie:id/sp_select_category</msg>
+<arg>${select_category_dropdown}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-02T11:20:17.636387" elapsed="0.973457"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2026-06-02T11:20:18.909692" level="INFO">xpath criteria: //android.widget.TextView[@text="Air conditioner"]</msg>
+<arg>${AirConditioning_option}</arg>
+<arg>30s</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2026-06-02T11:20:18.610151" elapsed="0.299711"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2026-06-02T11:20:18.914962" level="INFO">Clicking element 'xpath=//android.widget.TextView[@text="Air conditioner"]'.</msg>
+<msg time="2026-06-02T11:20:20.002585" level="INFO">xpath criteria: //android.widget.TextView[@text="Air conditioner"]</msg>
+<arg>${AirConditioning_option}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-02T11:20:18.910335" elapsed="1.092455"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2026-06-02T11:20:20.166730" level="INFO">criteria is com.digirealtytech.bellevie:id/sp_select_sub_category</msg>
+<arg>${sub_category_dropdown}</arg>
+<arg>30s</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2026-06-02T11:20:20.003790" elapsed="0.163229"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2026-06-02T11:20:20.176838" level="INFO">Clicking element 'id=com.digirealtytech.bellevie:id/sp_select_sub_category'.</msg>
+<msg time="2026-06-02T11:20:21.129081" level="INFO">criteria is com.digirealtytech.bellevie:id/sp_select_sub_category</msg>
+<arg>${sub_category_dropdown}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-02T11:20:20.167758" elapsed="0.961662"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2026-06-02T11:20:21.369464" level="INFO">xpath criteria: //android.widget.TextView[@text="AC leakage"]</msg>
+<arg>${AC_leaking_option}</arg>
+<arg>30s</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2026-06-02T11:20:21.130230" elapsed="0.239394"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2026-06-02T11:20:21.376166" level="INFO">Clicking element 'xpath=//android.widget.TextView[@text="AC leakage"]'.</msg>
+<msg time="2026-06-02T11:20:22.375711" level="INFO">xpath criteria: //android.widget.TextView[@text="AC leakage"]</msg>
+<arg>${AC_leaking_option}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-02T11:20:21.370057" elapsed="1.005884"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2026-06-02T11:20:22.576942" level="INFO">criteria is com.digirealtytech.bellevie:id/et_description</msg>
+<arg>${description_field}</arg>
+<arg>30s</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2026-06-02T11:20:22.376487" elapsed="0.200808"/>
+</kw>
+<kw name="Input Text" owner="AppiumLibrary">
+<msg time="2026-06-02T11:20:22.588213" level="INFO">Typing text 'This is a test ticket description added by SDET Tech' into text field 'id=com.digirealtytech.bellevie:id/et_description'</msg>
+<msg time="2026-06-02T11:20:22.796658" level="INFO">criteria is com.digirealtytech.bellevie:id/et_description</msg>
+<arg>${description_field}</arg>
+<arg>This is a test ticket description added by SDET Tech</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-02T11:20:22.578020" elapsed="0.219030"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2026-06-02T11:20:23.553033" level="INFO">criteria is com.digirealtytech.bellevie:id/btn_submit</msg>
+<arg>${submit_btn}</arg>
+<arg>30s</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2026-06-02T11:20:22.797927" elapsed="0.755482"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2026-06-02T11:20:23.561474" level="INFO">Clicking element 'id=com.digirealtytech.bellevie:id/btn_submit'.</msg>
+<msg time="2026-06-02T11:20:23.781796" level="INFO">criteria is com.digirealtytech.bellevie:id/btn_submit</msg>
+<arg>${submit_btn}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-02T11:20:23.554062" elapsed="0.228031"/>
+</kw>
+<status status="PASS" start="2026-06-02T11:20:08.425092" elapsed="15.357358"/>
+</kw>
+<kw name="validate the ticket created successfully for specific targeted user" owner="Mobile_Ticket">
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-06-02T11:20:28.787203" level="INFO">Slept 5 seconds.</msg>
+<arg>5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-06-02T11:20:23.785098" elapsed="5.002441"/>
+</kw>
+<kw name="Get Text" owner="AppiumLibrary">
+<msg time="2026-06-02T11:20:28.926917" level="INFO">Element 'id=com.digirealtytech.bellevie:id/tv_desc' text is 'Ticket ID : 10006089 has been created successfully' </msg>
+<msg time="2026-06-02T11:20:28.927177" level="INFO">criteria is com.digirealtytech.bellevie:id/tv_desc</msg>
+<msg time="2026-06-02T11:20:28.927481" level="INFO">${popup_text} = Ticket ID : 10006089 has been created successfully</msg>
+<var>${popup_text}</var>
+<arg>${ticket_popup}</arg>
+<doc>Returns the text of the element with the ``locator``.</doc>
+<status status="PASS" start="2026-06-02T11:20:28.788137" elapsed="0.139430"/>
+</kw>
+<kw name="Split String" owner="String">
+<msg time="2026-06-02T11:20:28.930958" level="INFO">@{Full_List} = [ Ticket ID  |  10006089 has been created successfully ]</msg>
+<var>@{Full_List}</var>
+<arg>${popup_text}</arg>
+<arg>:</arg>
+<doc>Splits the ``string`` using ``separator`` as a delimiter string.</doc>
+<status status="PASS" start="2026-06-02T11:20:28.928062" elapsed="0.003014"/>
+</kw>
+<kw name="Split String" owner="String">
+<msg time="2026-06-02T11:20:28.932974" level="INFO">@{Ticket_ID_Part} = [  10006089  |  been created successfully ]</msg>
+<var>@{Ticket_ID_Part}</var>
+<arg>${Full_List}[1]</arg>
+<arg>has</arg>
+<doc>Splits the ``string`` using ``separator`` as a delimiter string.</doc>
+<status status="PASS" start="2026-06-02T11:20:28.931601" elapsed="0.001501"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-06-02T11:20:28.934710" level="INFO">${Ticket_ID} =  10006089 </msg>
+<var>${Ticket_ID}</var>
+<arg>${Ticket_ID_Part}[0]</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-06-02T11:20:28.933545" elapsed="0.001270"/>
+</kw>
+<kw name="Strip String" owner="String">
+<msg time="2026-06-02T11:20:28.935720" level="INFO">${Ticket_ID} = 10006089</msg>
+<var>${Ticket_ID}</var>
+<arg>${Ticket_ID}</arg>
+<doc>Remove leading and/or trailing whitespaces from the given string.</doc>
+<status status="PASS" start="2026-06-02T11:20:28.935242" elapsed="0.000548"/>
+</kw>
+<kw name="Set Global Variable" owner="BuiltIn">
+<msg time="2026-06-02T11:20:28.936852" level="INFO">${Ticket_ID} = 10006089</msg>
+<arg>${Ticket_ID}</arg>
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<status status="PASS" start="2026-06-02T11:20:28.936090" elapsed="0.000865"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-06-02T11:20:30.939116" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-06-02T11:20:28.937269" elapsed="2.002187"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2026-06-02T11:20:31.064252" level="INFO">criteria is com.digirealtytech.bellevie:id/btn_comment</msg>
+<arg>${Acknowledge_btn}</arg>
+<arg>30s</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2026-06-02T11:20:30.939862" elapsed="0.124603"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2026-06-02T11:20:31.069807" level="INFO">Clicking element 'id=com.digirealtytech.bellevie:id/btn_comment'.</msg>
+<msg time="2026-06-02T11:20:32.217264" level="INFO">criteria is com.digirealtytech.bellevie:id/btn_comment</msg>
+<arg>${Acknowledge_btn}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-02T11:20:31.064979" elapsed="1.152545"/>
+</kw>
+<status status="PASS" start="2026-06-02T11:20:23.783793" elapsed="8.434128"/>
+</kw>
+<status status="PASS" start="2026-06-02T11:19:55.718896" elapsed="36.500048"/>
+</test>
+<test id="s1-t3" name="Take Action on the created ticket on admin web portal and validate the action taken successfully" line="27">
+<kw name="Open the browser with lodha_QA url" owner="Login">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-06-02T11:20:32.227328" level="INFO">Opening browser 'chrome' to base url 'https://qa-community.digirealty.in/'.</msg>
+<arg>https://qa-community.digirealty.in/</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-06-02T11:20:32.226298" elapsed="7.427862"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-06-02T11:20:39.654495" elapsed="0.052567"/>
+</kw>
+<status status="PASS" start="2026-06-02T11:20:32.224731" elapsed="7.482516"/>
+</kw>
+<kw name="Fill the login details" owner="Login">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-02T11:20:39.709321" level="INFO">Typing text 'surya.singh@sdettech.com' into text field 'id:emailInput'.</msg>
+<arg>${email_ID_Input}</arg>
+<arg>${email}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-02T11:20:39.708595" elapsed="0.361536"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Element Should Be Enabled" owner="SeleniumLibrary">
+<arg>${common_submit_Button}</arg>
+<doc>Verifies that element identified by ``locator`` is enabled.</doc>
+<status status="PASS" start="2026-06-02T11:20:40.072262" elapsed="0.081714"/>
+</kw>
+<msg time="2026-06-02T11:20:40.154455" level="INFO">${enabled} = True</msg>
+<var>${enabled}</var>
+<arg>SeleniumLibrary.Element Should Be Enabled</arg>
+<arg>${common_submit_Button}</arg>
+<doc>Runs the specified keyword and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-06-02T11:20:40.070780" elapsed="0.083791"/>
+</kw>
+<kw name="Run Keyword If" owner="BuiltIn">
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-06-02T11:20:40.157535" level="INFO">Button is enabled, no action</msg>
+<arg>Button is enabled, no action</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-06-02T11:20:40.156718" elapsed="0.001002"/>
+</kw>
+<arg>${enabled}</arg>
+<arg>Log</arg>
+<arg>Button is enabled, no action</arg>
+<arg>ELSE</arg>
+<arg>SeleniumLibrary.Click Element</arg>
+<arg>${tnc_Checkbox}</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="PASS" start="2026-06-02T11:20:40.155230" elapsed="0.002730"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-06-02T11:20:40.159316" level="INFO">Clicking element 'xpath://button[contains(@class, 'submit_btn')]'.</msg>
+<arg>${common_submit_Button}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-02T11:20:40.158568" elapsed="0.174388"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${sent_otp_text}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-06-02T11:20:40.333259" elapsed="0.777709"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-06-02T11:20:41.112297" level="INFO">Clicking element 'id:otp'.</msg>
+<arg>${otp_Input_field}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-02T11:20:41.111526" elapsed="0.273211"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-02T11:20:41.386774" level="INFO">Typing text '1234' into text field 'id:otp'.</msg>
+<arg>${otp_Input_field}</arg>
+<arg>${otp}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-02T11:20:41.385328" elapsed="0.255401"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-06-02T11:20:41.642586" level="INFO">Clicking element 'xpath://button[contains(@class, 'submit_btn')]'.</msg>
+<arg>${common_submit_Button}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-02T11:20:41.641612" elapsed="0.328324"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-06-02T11:20:44.972727" level="INFO">Slept 3 seconds.</msg>
+<arg>3s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-06-02T11:20:41.970581" elapsed="3.002485"/>
+</kw>
+<status status="PASS" start="2026-06-02T11:20:39.708037" elapsed="5.265371"/>
+</kw>
+<kw name="Open ticket section web" owner="Ticket">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${profileLogo}</arg>
+<arg>30s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-06-02T11:20:44.976012" elapsed="0.127818"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-06-02T11:20:45.105778" level="INFO">Clicking element 'xpath://span[text()='Ticket']'.</msg>
+<arg>xpath://span[text()='Ticket']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-02T11:20:45.104709" elapsed="0.267529"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>xpath://a[text()=' View Tickets ']</arg>
+<arg>30s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-06-02T11:20:45.372860" elapsed="0.072608"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-06-02T11:20:45.447019" level="INFO">Clicking element 'xpath://a[text()=' View Tickets ']'.</msg>
+<arg>xpath://a[text()=' View Tickets ']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-02T11:20:45.446252" elapsed="0.332666"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>id=view-ticket-export-btn</arg>
+<arg>30s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-06-02T11:20:45.779503" elapsed="0.537115"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-06-02T11:20:49.318669" level="INFO">Slept 3 seconds.</msg>
+<arg>3s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-06-02T11:20:46.317089" elapsed="3.001887"/>
+</kw>
+<status status="PASS" start="2026-06-02T11:20:44.974727" elapsed="4.344425"/>
+</kw>
+<kw name="Take action on the created ticket on admin web portal" owner="Ticket">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-06-02T11:20:49.322403" level="INFO">Clicking element 'xpath=//a[text()=' 10006089 ']'.</msg>
+<arg>xpath=//a[text()=' ${Ticket_ID} ']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-02T11:20:49.321475" elapsed="0.207663"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>xpath://button[text()='Update Status']</arg>
+<arg>30s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-06-02T11:20:49.529679" elapsed="0.484294"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-06-02T11:20:50.015375" level="INFO">Clicking element 'xpath://button[text()='Update Status']'.</msg>
+<arg>xpath://button[text()='Update Status']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-02T11:20:50.014588" elapsed="0.174228"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>xpath://select[@test-id="ticket-details-update-modal-status-select"]</arg>
+<arg>30s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-06-02T11:20:50.189148" elapsed="0.041382"/>
+</kw>
+<kw name="Select From List By Value" owner="SeleniumLibrary">
+<msg time="2026-06-02T11:20:50.231924" level="INFO">Selecting options from selection list 'xpath://select[@test-id="ticket-details-update-modal-status-select"]' by value Resolved.</msg>
+<arg>xpath://select[@test-id="ticket-details-update-modal-status-select"]</arg>
+<arg>Resolved</arg>
+<doc>Selects options from selection list ``locator`` by ``values``.</doc>
+<status status="PASS" start="2026-06-02T11:20:50.231163" elapsed="0.200215"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>xpath://textarea[@placeholder="Enter comment"]</arg>
+<arg>30s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-06-02T11:20:50.431947" elapsed="0.041455"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-02T11:20:50.474321" level="INFO">Typing text 'Ticket resolved successfully for SDET Tech' into text field 'xpath://textarea[@placeholder="Enter comment"]'.</msg>
+<arg>xpath://textarea[@placeholder="Enter comment"]</arg>
+<arg>Ticket resolved successfully for SDET Tech</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-02T11:20:50.473715" elapsed="0.344253"/>
+</kw>
+<kw name="Get WebElement" owner="SeleniumLibrary">
+<msg time="2026-06-02T11:20:50.843122" level="INFO">${webEle} = &lt;selenium.webdriver.remote.webelement.WebElement (session="775562d3603d39d1d6dc58f0d512aa85", element="f.380110241B2FF1E89FFCEAB20E6FD639.d.94B376277E45273DEF7788AFEC004100.e.182")&gt;</msg>
+<var>${webEle}</var>
+<arg>xpath://button[text()='Update']</arg>
+<doc>Returns the first WebElement matching the given ``locator``.</doc>
+<status status="PASS" start="2026-06-02T11:20:50.818387" elapsed="0.024913"/>
+</kw>
+<kw name="Execute Javascript" owner="SeleniumLibrary">
+<msg time="2026-06-02T11:20:50.844458" level="INFO">Executing JavaScript:
+arguments[0].scrollIntoView({block:'center', inline:'center'});
+By using argument:
+'&lt;selenium.webdriver.remote.webelement.WebElement (session="775562d3603d39d1d6dc58f0d512aa85", element="f.380110241B2FF1E89FFCEAB20E6FD639.d.94B376277E45273DEF7788AFEC004100.e.182")&gt;'</msg>
+<arg>arguments[0].scrollIntoView({block:'center', inline:'center'});</arg>
+<arg>ARGUMENTS</arg>
+<arg>${webEle}</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<status status="PASS" start="2026-06-02T11:20:50.843847" elapsed="0.017323"/>
+</kw>
+<kw name="Execute Javascript" owner="SeleniumLibrary">
+<msg time="2026-06-02T11:20:50.862596" level="INFO">Executing JavaScript:
+arguments[0].focus();
+By using argument:
+'&lt;selenium.webdriver.remote.webelement.WebElement (session="775562d3603d39d1d6dc58f0d512aa85", element="f.380110241B2FF1E89FFCEAB20E6FD639.d.94B376277E45273DEF7788AFEC004100.e.182")&gt;'</msg>
+<arg>arguments[0].focus();</arg>
+<arg>ARGUMENTS</arg>
+<arg>${webEle}</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<status status="PASS" start="2026-06-02T11:20:50.861805" elapsed="0.024540"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-06-02T11:20:50.887610" level="INFO">Clicking element 'xpath://button[text()='Update']'.</msg>
+<arg>xpath://button[text()='Update']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-02T11:20:50.886940" elapsed="0.159792"/>
+</kw>
+<status status="PASS" start="2026-06-02T11:20:49.319880" elapsed="1.727235"/>
+</kw>
+<kw name="validate the action taken successfully for specific targeted user" owner="Ticket">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>xpath://b[text()='Resolved']</arg>
+<arg>30s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-06-02T11:20:51.049042" elapsed="0.305808"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>//div[@class="heading-elements details-close-icon"]</arg>
+<arg>30s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-06-02T11:20:51.355237" elapsed="0.072521"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-06-02T11:20:51.428568" level="INFO">Clicking element '//div[@class="heading-elements details-close-icon"]'.</msg>
+<arg>//div[@class="heading-elements details-close-icon"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-02T11:20:51.428113" elapsed="0.217395"/>
+</kw>
+<status status="PASS" start="2026-06-02T11:20:51.048235" elapsed="0.597436"/>
+</kw>
+<status status="PASS" start="2026-06-02T11:20:32.221560" elapsed="19.424476"/>
+</test>
+<test id="s1-t4" name="Open the generated notofication on mobile app for the created ticket and validate the ticket status updated successfully on mobile app for specific targeted user" line="34">
+<kw name="Launch Mobile Application" owner="Mobile_Config_Setup">
+<kw name="Open Application" owner="AppiumLibrary">
+<arg>${REMOTE_URL}</arg>
+<arg>platformName=Android</arg>
+<arg>automationName=UiAutomator2</arg>
+<arg>udid=${DEVICE_UDID}</arg>
+<arg>deviceName=${DEVICE_NAME}</arg>
+<doc>Opens a new application to the given Appium server.
+Capabilities of appium server, Android and iOS,
+Please check https://appium.io/docs/en/2.19/guides/caps/
+| *Option*            | *Man.* | *Description*     |
+| remote_url          | Yes    | Appium server url |
+| alias               | No     | alias             |</doc>
+<status status="PASS" start="2026-06-02T11:20:51.648602" elapsed="6.749593"/>
+</kw>
+<status status="PASS" start="2026-06-02T11:20:51.648072" elapsed="6.750611"/>
+</kw>
+<kw name="Open the ticket resolved trigerred notification" owner="Mobile_Ticket">
+<kw name="Open Notifications" owner="AppiumLibrary">
+<doc>Opens and expands an Android device's notification drawer.</doc>
+<status status="PASS" start="2026-06-02T11:20:58.402263" elapsed="0.040827"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<msg time="2026-06-02T11:20:59.648291" level="INFO">xpath criteria: //android.widget.TextView[@resource-id="android:id/title" and contains(@text,"Ticket Resolved")]</msg>
+<arg>${ticket_resolved_notification}</arg>
+<arg>30s</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2026-06-02T11:20:58.443886" elapsed="1.204610"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2026-06-02T11:20:59.654991" level="INFO">Clicking element 'xpath=//android.widget.TextView[@resource-id="android:id/title" and contains(@text,"Ticket Resolved")]'.</msg>
+<msg time="2026-06-02T11:21:00.073138" level="INFO">xpath criteria: //android.widget.TextView[@resource-id="android:id/title" and contains(@text,"Ticket Resolved")]</msg>
+<arg>${ticket_resolved_notification}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-02T11:20:59.649018" elapsed="0.424399"/>
+</kw>
+<status status="PASS" start="2026-06-02T11:20:58.400348" elapsed="1.673464"/>
+</kw>
+<kw name="validate the ticket status updated successfully on mobile app for specific targeted user" owner="Mobile_Ticket">
+<kw name="Get Text" owner="AppiumLibrary">
+<msg time="2026-06-02T11:21:00.990305" level="INFO">Element 'id=com.digirealtytech.bellevie:id/tv_status' text is 'RESOLVED' </msg>
+<msg time="2026-06-02T11:21:00.990399" level="INFO">criteria is com.digirealtytech.bellevie:id/tv_status</msg>
+<msg time="2026-06-02T11:21:00.990471" level="INFO">${status_text} = RESOLVED</msg>
+<var>${status_text}</var>
+<arg>${ticket_status}</arg>
+<doc>Returns the text of the element with the ``locator``.</doc>
+<status status="PASS" start="2026-06-02T11:21:00.075451" elapsed="0.915040"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${status_text}</arg>
+<arg>RESOLVED</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2026-06-02T11:21:00.990672" elapsed="0.000300"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Ticket status validated as: ${status_text}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-06-02T11:21:00.991074" elapsed="0.000292"/>
+</kw>
+<kw name="Close All Applications" owner="AppiumLibrary">
+<doc>Closes all open applications.</doc>
+<status status="PASS" start="2026-06-02T11:21:00.991477" elapsed="7.691725"/>
+</kw>
+<status status="PASS" start="2026-06-02T11:21:00.074868" elapsed="8.608622"/>
+</kw>
+<status status="PASS" start="2026-06-02T11:20:51.646858" elapsed="17.037398"/>
+</test>
+<doc>To validate ticket lifecycle flow</doc>
+<status status="PASS" start="2026-06-02T11:19:31.745107" elapsed="96.941541"/>
+</suite>
+<statistics>
+<total>
+<stat pass="4" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Ticket Lifecycle Test" id="s1" pass="4" fail="0" skip="0">Ticket Lifecycle Test</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2026-06-02T11:20:14.002540" level="WARN">Keyword 'Capture Page Screenshot' could not be run on failure: Multiple keywords with name 'Capture Page Screenshot' found. Give the full name of the keyword you want to use:
+    AppiumLibrary.Capture Page Screenshot
+    SeleniumLibrary.Capture Page Screenshot</msg>
+<msg time="2026-06-02T11:20:14.008518" level="WARN">Keyword 'BuiltIn.Run Keyword Unless' is deprecated. </msg>
+</errors>
+</robot>

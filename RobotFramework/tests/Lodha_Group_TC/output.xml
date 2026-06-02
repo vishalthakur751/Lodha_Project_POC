@@ -1,0 +1,297 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.14.4 on win32)" generated="2026-05-29T10:33:47.331599" rpa="false" schemaversion="5">
+<suite id="s1" name="Notice Flow" source="C:\Users\Vishal Thakur\RobotFramework\RobotFramework\tests\Lodha_Group_TC\Notice_Flow.robot">
+<test id="s1-t1" name="Validate Successful Login" line="10">
+<kw name="Open the browser with lodha_QA url" owner="Login">
+<kw name="Create Webdriver" owner="SeleniumLibrary">
+<msg time="2026-05-29T10:33:48.515214" level="INFO">Creating an instance of the Chrome WebDriver.</msg>
+<arg>Chrome</arg>
+<doc>Creates an instance of Selenium WebDriver.</doc>
+<status status="PASS" start="2026-05-29T10:33:48.407537" elapsed="4.383870"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-05-29T10:33:52.791878" elapsed="0.058689"/>
+</kw>
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2026-05-29T10:33:52.851435" level="INFO">Opening url 'https://qa-community.digirealty.in/'</msg>
+<arg>https://qa-community.digirealty.in/</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2026-05-29T10:33:52.851115" elapsed="4.308315"/>
+</kw>
+<status status="PASS" start="2026-05-29T10:33:48.406358" elapsed="8.753374"/>
+</kw>
+<kw name="Fill the login details" owner="Login">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-05-29T10:33:57.162228" level="INFO">Typing text 'surya.singh@sdettech.com' into text field 'id:emailInput'.</msg>
+<arg>${email_ID_Input}</arg>
+<arg>${email}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-29T10:33:57.161273" elapsed="0.400837"/>
+</kw>
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Element Should Be Enabled" owner="SeleniumLibrary">
+<arg>${common_submit_Button}</arg>
+<doc>Verifies that element identified by ``locator`` is enabled.</doc>
+<status status="PASS" start="2026-05-29T10:33:57.563491" elapsed="0.197892"/>
+</kw>
+<msg time="2026-05-29T10:33:57.761744" level="INFO">${enabled} = True</msg>
+<var>${enabled}</var>
+<arg>Element Should Be Enabled</arg>
+<arg>${common_submit_Button}</arg>
+<doc>Runs the specified keyword and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-05-29T10:33:57.562522" elapsed="0.199302"/>
+</kw>
+<kw name="Run Keyword If" owner="BuiltIn">
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-05-29T10:33:57.763932" level="INFO">Button is enabled, no action</msg>
+<arg>Button is enabled, no action</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-05-29T10:33:57.763323" elapsed="0.000747"/>
+</kw>
+<arg>${enabled}</arg>
+<arg>Log</arg>
+<arg>Button is enabled, no action</arg>
+<arg>ELSE</arg>
+<arg>Click Button</arg>
+<arg>${tnc_Checkbox}</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="PASS" start="2026-05-29T10:33:57.762193" elapsed="0.002053"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-29T10:33:57.765107" level="INFO">Clicking element 'xpath://button[contains(@class, 'submit_btn')]'.</msg>
+<arg>${common_submit_Button}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-29T10:33:57.764563" elapsed="0.297004"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${sent_otp-text}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-29T10:33:58.061985" elapsed="0.876259"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-29T10:33:58.939120" level="INFO">Clicking element 'id:otp'.</msg>
+<arg>${otp_Input_field}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-29T10:33:58.938591" elapsed="0.452058"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-05-29T10:33:59.392027" level="INFO">Typing text '1234' into text field 'id:otp'.</msg>
+<arg>${otp_Input_field}</arg>
+<arg>${otp}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-29T10:33:59.391256" elapsed="0.251206"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-29T10:33:59.643486" level="INFO">Clicking element 'xpath://button[contains(@class, 'submit_btn')]'.</msg>
+<arg>${common_submit_Button}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-29T10:33:59.642886" elapsed="0.311573"/>
+</kw>
+<status status="PASS" start="2026-05-29T10:33:57.160624" elapsed="2.794086"/>
+</kw>
+<status status="PASS" start="2026-05-29T10:33:48.405148" elapsed="11.551418"/>
+</test>
+<test id="s1-t2" name="Create a notice to specific targeted user" line="14">
+<kw name="Open notice section" owner="NoticePage">
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-29T10:34:09.965465" level="INFO">Slept 10 seconds.</msg>
+<arg>10s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-29T10:33:59.962000" elapsed="10.003846"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${profileLogo}</arg>
+<arg>30s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-29T10:34:09.966262" elapsed="0.110175"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-29T10:34:10.077360" level="INFO">Clicking element 'xpath://span[text()='Notice']'.</msg>
+<arg>${notice_section}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-29T10:34:10.076799" elapsed="0.367768"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${create_notice_btn}</arg>
+<arg>30s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-29T10:34:10.444938" elapsed="0.106289"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-29T10:34:10.553083" level="INFO">Clicking element 'xpath://a[@test-id="sidebar-notice-create-notice"]'.</msg>
+<arg>${create_notice_btn}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-29T10:34:10.551760" elapsed="0.383573"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${notice_page_header}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-29T10:34:10.935709" elapsed="0.893565"/>
+</kw>
+<status status="PASS" start="2026-05-29T10:33:59.961442" elapsed="11.868099"/>
+</kw>
+<kw name="Create notice for specific targeted user" owner="NoticePage">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-05-29T10:34:11.831689" level="INFO">Typing text 'This is testing notice from SDET Tech !!' into text field 'xpath://input[@placeholder="Enter Title"]'.</msg>
+<arg>${tile_input}</arg>
+<arg>${notice_title}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-29T10:34:11.831062" elapsed="0.645305"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-29T10:34:12.477292" level="INFO">Clicking element 'xpath:(//div[@class="input-group-append cursor-pointer"])[1]'.</msg>
+<arg>${calendar_icon}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-29T10:34:12.476755" elapsed="0.337440"/>
+</kw>
+<kw name="Execute Javascript" owner="SeleniumLibrary">
+<msg time="2026-05-29T10:34:12.814948" level="INFO">Executing JavaScript:
+window.scrollTo(0, 200)
+Without any arguments.</msg>
+<arg>window.scrollTo(0, 200)</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<status status="PASS" start="2026-05-29T10:34:12.814557" elapsed="0.033697"/>
+</kw>
+<kw name="Wait Until Keyword Succeeds" owner="BuiltIn">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-29T10:34:12.850327" level="INFO">Clicking element 'xpath:(//span[@class="chevron ngb-tp-chevron"])[2]'.</msg>
+<arg>${upArrow}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-29T10:34:12.849797" elapsed="0.353779"/>
+</kw>
+<arg>10x</arg>
+<arg>1s</arg>
+<arg>click element</arg>
+<arg>${upArrow}</arg>
+<doc>Runs the specified keyword and retries if it fails.</doc>
+<status status="PASS" start="2026-05-29T10:34:12.848643" elapsed="0.355152"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-29T10:34:13.204687" level="INFO">Clicking element 'xpath://button[text()='OK']'.</msg>
+<arg>${okBtn}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-29T10:34:13.204106" elapsed="0.267665"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-05-29T10:34:13.472772" level="INFO">Typing text 'This notice is created to validate the notice flow for specific targeted user' into text field 'xpath://div[@class="ql-editor ql-blank"]'.</msg>
+<arg>${description_input}</arg>
+<arg>${notice_description}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-29T10:34:13.472107" elapsed="0.790127"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>${publish_btn}</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-05-29T10:34:14.262585" elapsed="0.350125"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-29T10:34:14.613531" level="INFO">Clicking element 'xpath://div[text()="Select Wings"]/following-sibling::div/input'.</msg>
+<arg>${targeted_wings_dropdown}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-29T10:34:14.613025" elapsed="0.341718"/>
+</kw>
+<kw name="Wait Until Keyword Succeeds" owner="BuiltIn">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-29T10:34:14.956393" level="INFO">Clicking element 'xpath://button[contains(text(),"Select all")]'.</msg>
+<arg>${select_all_option}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-29T10:34:14.955905" elapsed="0.266279"/>
+</kw>
+<arg>10x</arg>
+<arg>1s</arg>
+<arg>click element</arg>
+<arg>${select_all_option}</arg>
+<doc>Runs the specified keyword and retries if it fails.</doc>
+<status status="PASS" start="2026-05-29T10:34:14.955081" elapsed="0.267301"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-29T10:34:15.223189" level="INFO">Clicking element 'xpath://div[text()="Select Flats"]/following-sibling::div/input'.</msg>
+<arg>${targeted_flats_dropdown}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-29T10:34:15.222674" elapsed="0.289064"/>
+</kw>
+<kw name="Wait Until Keyword Succeeds" owner="BuiltIn">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-29T10:34:15.513424" level="INFO">Clicking element 'xpath://button[contains(text(),"Select all")]'.</msg>
+<arg>${select_all_option}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-29T10:34:15.512921" elapsed="0.267051"/>
+</kw>
+<arg>10x</arg>
+<arg>1s</arg>
+<arg>click element</arg>
+<arg>${select_all_option}</arg>
+<doc>Runs the specified keyword and retries if it fails.</doc>
+<status status="PASS" start="2026-05-29T10:34:15.512080" elapsed="0.268089"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-29T10:34:15.780979" level="INFO">Clicking element 'id:selecttargetgroup'.</msg>
+<arg>${targeted_residents_dropdown}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-29T10:34:15.780452" elapsed="0.271235"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-29T10:34:16.052652" level="INFO">Clicking element 'xpath://option[@value="All residents"]'.</msg>
+<arg>${all_residents_option}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-29T10:34:16.052032" elapsed="0.132137"/>
+</kw>
+<kw name="Press Keys" owner="SeleniumLibrary">
+<msg time="2026-05-29T10:34:16.185105" level="INFO">Sending key(s) ('\\t',) to id:selecttargetgroup element.</msg>
+<msg time="2026-05-29T10:34:16.523442" level="INFO">Sending keys \t</msg>
+<arg>${targeted_residents_dropdown}</arg>
+<arg>\\t</arg>
+<doc>Simulates the user pressing key(s) to an element or on the active browser.</doc>
+<status status="PASS" start="2026-05-29T10:34:16.184501" elapsed="0.367672"/>
+</kw>
+<kw name="Execute Javascript" owner="SeleniumLibrary">
+<msg time="2026-05-29T10:34:16.552775" level="INFO">Executing JavaScript:
+window.scrollTo(0, document.body.scrollHeight)
+Without any arguments.</msg>
+<arg>window.scrollTo(0, document.body.scrollHeight)</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<status status="PASS" start="2026-05-29T10:34:16.552485" elapsed="0.018879"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-29T10:34:16.572231" level="INFO">Clicking element 'xpath://button[@id="create-notice-publish-btn"]'.</msg>
+<arg>${ptBtn}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-29T10:34:16.571700" elapsed="0.200431"/>
+</kw>
+<status status="PASS" start="2026-05-29T10:34:11.830452" elapsed="4.941921"/>
+</kw>
+<kw name="validate the notice created successfully for specific targeted user" owner="NoticePage">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${Recent_Notice}</arg>
+<arg>30s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-29T10:34:16.773515" elapsed="0.449081"/>
+</kw>
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<msg time="2026-05-29T10:34:17.223517" level="INFO">Verifying element 'xpath:(//td)[1]' contains exact text 'This is testing notice from SDET Tech !!'.</msg>
+<arg>${Recent_Notice}</arg>
+<arg>${notice_title}</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="PASS" start="2026-05-29T10:34:17.222928" elapsed="0.131499"/>
+</kw>
+<status status="PASS" start="2026-05-29T10:34:16.772960" elapsed="0.581710"/>
+</kw>
+<status status="PASS" start="2026-05-29T10:33:59.959709" elapsed="17.396454"/>
+</test>
+<doc>To validate notice flow</doc>
+<status status="PASS" start="2026-05-29T10:33:47.336822" elapsed="30.030751"/>
+</suite>
+<statistics>
+<total>
+<stat pass="2" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Notice Flow" id="s1" pass="2" fail="0" skip="0">Notice Flow</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

@@ -1,0 +1,12 @@
+app_notification: xpath=//android.widget.FrameLayout[@resource-id='com.android.systemui:id/expandableNotificationRow'][.//android.widget.TextView[@resource-id='android:id/text' and contains(@text,'SDET Tech')]]
+app_notification_title: id=com.digirealtytech.bellevie:id/tv_title
+app_notification_title_page: id=com.digirealtytech.bellevie:id/tv_title_page
+
+
+
+
+
+
+
+
+

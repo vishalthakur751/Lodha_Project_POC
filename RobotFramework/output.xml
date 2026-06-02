@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.1 (Python 3.14.3 on win32)" generated="2026-03-03T12:30:15.606340" rpa="false" schemaversion="5">
+<suite id="s1" name="RobotFramework" source="C:\Users\Vishal Thakur\PycharmProjects\RobotFramework">
+<suite id="s1-s1" name="Tests" source="C:\Users\Vishal Thakur\PycharmProjects\RobotFramework\tests">
+<suite id="s1-s1-s1" name="testDemo2" source="C:\Users\Vishal Thakur\PycharmProjects\RobotFramework\tests\testDemo2.robot">
+<test id="s1-s1-s1-t1" name="Validate cards displays in the shopping page" line="20">
+<kw name="Open the browser with mortgage payment url" owner="resource" type="SETUP">
+<kw name="Create Webdriver" owner="SeleniumLibrary">
+<msg time="2026-03-03T12:30:15.735732" level="INFO">Creating an instance of the Chrome WebDriver.</msg>
+<arg>Chrome</arg>
+<doc>Creates an instance of Selenium WebDriver.</doc>
+<status status="PASS" start="2026-03-03T12:30:15.730218" elapsed="0.629626"/>
+</kw>
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2026-03-03T12:30:16.360179" level="INFO">Opening url 'https://rahulshettyacademy.com/loginpagePractise/'</msg>
+<arg>${URL}</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2026-03-03T12:30:16.360032" elapsed="1.979035"/>
+</kw>
+<status status="PASS" start="2026-03-03T12:30:15.729271" elapsed="2.609923"/>
+</kw>
+<kw name="Fill the login form">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-03T12:30:18.340166" level="INFO">Typing text 'rahulshettyacademy' into text field 'id:username'.</msg>
+<arg>id:username</arg>
+<arg>${username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-03T12:30:18.339906" elapsed="0.068950"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2026-03-03T12:30:18.409218" level="INFO">Typing password into text field 'id:password'.</msg>
+<msg time="2026-03-03T12:30:18.429430" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>id:password</arg>
+<arg>${password}</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-03T12:30:18.409015" elapsed="0.061624"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-03-03T12:30:18.470938" level="INFO">Clicking button 'id:signInBtn'.</msg>
+<arg>id:signInBtn</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-03T12:30:18.470787" elapsed="0.059096"/>
+</kw>
+<arg>${user_name}</arg>
+<arg>${Valid_password}</arg>
+<status status="PASS" start="2026-03-03T12:30:18.339609" elapsed="0.190385"/>
+</kw>
+<kw name="wait until element is located in the page">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${element}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-03-03T12:30:18.533851" elapsed="2.389337"/>
+</kw>
+<arg>${Shop_Page_Load}</arg>
+<status status="PASS" start="2026-03-03T12:30:18.533325" elapsed="2.389976"/>
+</kw>
+<kw name="Verify card titles in the shop page">
+<kw name="Create List" owner="BuiltIn">
+<msg time="2026-03-03T12:30:20.924424" level="INFO">@{expectedList} = [ iphone X | Samsung Note 8 | Nokia Edge | Blackberry ]</msg>
+<var>@{expectedList}</var>
+<arg>iphone X</arg>
+<arg>Samsung Note 8</arg>
+<arg>Nokia Edge</arg>
+<arg>Blackberry</arg>
+<doc>Returns a list containing given items.</doc>
+<status status="PASS" start="2026-03-03T12:30:20.923912" elapsed="0.000548"/>
+</kw>
+<kw name="Get WebElements" owner="SeleniumLibrary">
+<msg time="2026-03-03T12:30:20.935179" level="INFO">${Elements} = [&lt;selenium.webdriver.remote.webelement.WebElement (session="9a7b53eb4e30b69d2b3baa5895406c98", element="f.C71BCAEF7DBDFFF234B7BD51C86C05E2.d.5EC01CA3E0A8B7F6601F4FBFA7FCC84A.e.51")&gt;, &lt;selenium.webdriv...</msg>
+<var>${Elements}</var>
+<arg>css:.card-title</arg>
+<doc>Returns a list of WebElement objects matching the ``locator``.</doc>
+<status status="PASS" start="2026-03-03T12:30:20.924590" elapsed="0.010688"/>
+</kw>
+<kw name="FOR ${Element} IN">
+<msg time="2026-03-03T12:30:20.937803" level="FAIL">No keyword with name 'FOR ${Element} IN' found.</msg>
+<arg>@{Elements}</arg>
+<status status="FAIL" start="2026-03-03T12:30:20.937664" elapsed="0.000276">No keyword with name 'FOR ${Element} IN' found.</status>
+</kw>
+<kw name="Log ${Element.text}">
+<status status="NOT RUN" start="2026-03-03T12:30:20.939004" elapsed="0.000050"/>
+</kw>
+<kw name="End">
+<status status="NOT RUN" start="2026-03-03T12:30:20.939196" elapsed="0.000023"/>
+</kw>
+<status status="FAIL" start="2026-03-03T12:30:20.923643" elapsed="0.015717">No keyword with name 'FOR ${Element} IN' found.</status>
+</kw>
+<kw name="Close Browser Session" owner="resource" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-03-03T12:30:20.940431" elapsed="2.108205"/>
+</kw>
+<status status="PASS" start="2026-03-03T12:30:20.940149" elapsed="2.108611"/>
+</kw>
+<status status="FAIL" start="2026-03-03T12:30:15.728438" elapsed="7.320724">No keyword with name 'FOR ${Element} IN' found.</status>
+</test>
+<doc>To validate the login form</doc>
+<status status="FAIL" start="2026-03-03T12:30:15.628639" elapsed="7.421522"/>
+</suite>
+<status status="FAIL" start="2026-03-03T12:30:15.627241" elapsed="7.423870"/>
+</suite>
+<status status="FAIL" start="2026-03-03T12:30:15.607341" elapsed="7.444712"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="RobotFramework" id="s1" pass="0" fail="1" skip="0">RobotFramework</stat>
+<stat name="Tests" id="s1-s1" pass="0" fail="1" skip="0">RobotFramework.Tests</stat>
+<stat name="testDemo2" id="s1-s1-s1" pass="0" fail="1" skip="0">RobotFramework.Tests.testDemo2</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

@@ -1,0 +1,18 @@
+profileLogo : xpath://span[@class="avatar avatar-online"]
+email_ID_Input :   id:emailInput
+common_submit_Button :   xpath://button[contains(@class, 'submit_btn')]
+tnc_Checkbox :   xpath://input[@type="checkbox"]
+sent_otp_text :  xpath://p[contains(text(),'OTP has been sent')]
+otp_Input_field :  id:otp
+home_dashboard :  xpath://span[text()='Dashboard']
+
+
+
+
+
+
+
+
+
+
+

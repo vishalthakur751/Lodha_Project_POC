@@ -1,0 +1,7 @@
+allow_btn:  id=com.android.permissioncontroller:id/permission_allow_button
+mobile_text_field:  xpath=//android.widget.EditText[@hint='Mobile number']
+mobile_number_field:  id=com.digirealtytech.bellevie:id/et_mobileno
+continue_btn:  id=com.digirealtytech.bellevie:id/btn_continue
+otp_field:  xpath=//android.widget.EditText
+yes_btn:  id=com.digirealtytech.bellevie:id/btn_yes
+society_section:  id=com.digirealtytech.bellevie:id/bm_society

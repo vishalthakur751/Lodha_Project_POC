@@ -1,0 +1,17 @@
+select_society_dropdown:  id=com.digirealtytech.bellevie:id/tv_society
+society_option:  xpath=//android.widget.TextView[@text="sdettechFederation"]
+shortcuts_section: xpath=//android.widget.TextView[@text='Shortcuts']
+raise_ticket_option: xpath=//android.widget.Button[@text="Raise Ticket"]
+add_btn: id=com.digirealtytech.bellevie:id/img_fabbtn_add
+select_area_dropdown: id=com.digirealtytech.bellevie:id/sp_select_area
+my_apartment_option: xpath=//android.widget.TextView[@text="My Apartment"]
+select_category_dropdown: id=com.digirealtytech.bellevie:id/sp_select_category
+AirConditioning_option: xpath=//android.widget.TextView[@text="Air conditioner"]
+sub_category_dropdown: id=com.digirealtytech.bellevie:id/sp_select_sub_category
+AC_leaking_option: xpath=//android.widget.TextView[@text="AC leakage"]
+description_field: id=com.digirealtytech.bellevie:id/et_description
+submit_btn: id=com.digirealtytech.bellevie:id/btn_submit
+ticket_popup: id=com.digirealtytech.bellevie:id/tv_desc
+Acknowledge_btn: id=com.digirealtytech.bellevie:id/btn_comment
+ticket_resolved_notification: xpath=//android.widget.TextView[@resource-id="android:id/title" and contains(@text,"Ticket Resolved")]
+ticket_status: id=com.digirealtytech.bellevie:id/tv_status
